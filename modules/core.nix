@@ -78,6 +78,7 @@ in {
       zsh-completions
 
       # edit
+      delta
       fd
       lazygit
       nvim
