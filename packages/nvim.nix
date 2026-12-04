@@ -7,7 +7,6 @@
   waylandSupport = false;
   plugins = with vimPlugins; [
     guess-indent-nvim
-    lualine-nvim
     mini-nvim
     nvim-lspconfig
     nvim-treesitter.withAllGrammars
