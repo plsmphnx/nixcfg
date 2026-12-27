@@ -41,7 +41,6 @@ in {
   };
 
   networking = {
-    networkmanager.wifi.backend = "iwd";
     nftables.enable = true;
     firewall.trustedInterfaces = [ config.services.tailscale.interfaceName ];
   };

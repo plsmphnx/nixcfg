@@ -1,9 +1,8 @@
 { config, ... }: {
   hardware = {
     nvidia = {
-      package = config.boot.kernelPackages.nvidiaPackages.latest;
+      branch = "latest";
       open = true;
-      modesetting.enable = true;
       powerManagement.enable = true;
     };
     nvidia-container-toolkit.enable = true;
